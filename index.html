@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Favourite Person ♡</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #fff8f4;
+  color: #a64e70;
+  overflow-x: hidden;
+}
+
+header {
+  background: #f9b9cf;
+  padding: 16px;
+  text-align: center;
+  border-bottom: 7px dotted white;
+  color: white;
+  letter-spacing: 3px;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  background:
+    radial-gradient(circle at 20% 30%, #fff1bd 0 5%, transparent 6%),
+    radial-gradient(circle at 80% 60%, #ffe9a8 0 7%, transparent 8%),
+    linear-gradient(160deg, #f8b5ce, #ffe2e9 55%, #fff4d5);
+}
+
+.hero h1 {
+  font-size: clamp(38px, 8vw, 70px);
+  color: #fff;
+  text-shadow: 2px 3px 8px #d98ba8;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #a64e70;
+  font-size: 19px;
+  margin-bottom: 28px;
+}
+
+button {
+  background: #fff9e8;
+  border: 2px solid #f3c6a9;
+  color: #b65c7d;
+  padding: 13px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: .3s;
+  font-family: Georgia, serif;
+}
+
+button:hover {
+  background: #ffe4a8;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 32px;
+  color: #ce7899;
+  margin-bottom: 18px;
+}
+
+.subtitle {
+  color: #b68b77;
+  margin-bottom: 35px;
+}
+
+.card {
+  max-width: 650px;
+  margin: auto;
+  padding: 35px;
+  border-radius: 25px;
+  background: #fffdf6;
+  border: 2px solid #f8d4dc;
+  box-shadow: 0 8px 25px #e9b9c744;
+  line-height: 1.9;
+}
+
+.reasons {
+  background: #fff0e8;
+}
+
+.reason {
+  max-width: 500px;
+  margin: 12px auto;
+  padding: 16px;
+  background: #fffaf0;
+  border-radius: 18px;
+  border: 1px solid #f5d6c3;
+}
+
+.gallery {
+  background: linear-gradient(#fff9f3, #ffeaf0);
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.photo {
+  min-height: 190px;
+  border: 7px solid white;
+  background: #ffe4e9;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px #d9a6b855;
+  color: #bd7790;
+}
+
+.surprise {
+  background: linear-gradient(135deg, #f8bfd2, #fff0bd);
+}
+
+#secret {
+  display: none;
+  margin: 25px auto 0;
+  max-width: 550px;
+  padding: 25px;
+  background: #fffaf1;
+  border-radius: 20px;
+  line-height: 1.8;
+}
+
+footer {
+  padding: 25px;
+  background: #f5b8ce;
+  text-align: center;
+  color: white;
+  border-top: 6px dotted white;
+}
+
+.heart {
+  position: fixed;
+  pointer-events: none;
+  animation: float 5s linear forwards;
+  z-index: 10;
+}
+
+@keyframes float {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-100vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  A LITTLE CORNER OF THE INTERNET ♡
+</header>
+
+<div class="hero">
+  <h1>For My Favourite Person ♡</h1>
+  <p>A little website made with lots of love.</p>
+  <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+    Open your little surprise ♡
+  </button>
+</div>
+
+<section id="letter">
+  <h2>A letter for you ♡</h2>
+  <p class="subtitle">Something I wanted you to know...</p>
+
+  <div class="card">
+    My favourite person,
+
+    <br><br>
+
+    I made this little corner of the internet just for you.
+    I wanted to create something special that you could visit
+    whenever you wanted.
+
+    <br><br>
+
+    You make my days brighter, and I'm so grateful
+    to have you in my life.
+
+    <br><br>
+
+    I hope you like this little gift. ♡
+
+    <br><br>
+
+    With love, always.
+  </div>
+</section>
+
+<section class="reasons">
+  <h2>Reasons why I love you ♡</h2>
+  <p class="subtitle">Just a few of the many...</p>
+
+  <div class="reason">♡ Your smile</div>
+  <div class="reason">♡ The way you make me laugh</div>
+  <div class="reason">♡ Every little moment with you</div>
+  <div class="reason">♡ Simply being yourself</div>
+  <div class="reason">♡ Because you're you</div>
+</section>
+
+<section class="gallery">
+  <h2>Our little memories ♡</h2>
+  <p class="subtitle">A place for all my favourite moments.</p>
+
+  <div class="photos">
+    <div class="photo">Our first picture ♡</div>
+    <div class="photo">A favourite memory ♡</div>
+    <div class="photo">Another little moment ♡</div>
+  </div>
+</section>
+
+<section class="surprise">
+  <h2>One last little thing...</h2>
+  <p class="subtitle">There's something waiting for you.</p>
+
+  <button onclick="document.getElementById('secret').style.display='block'">
+    Click me ♡
+  </button>
+
+  <div id="secret">
+    <h2>You're special to me ♡</h2>
+    I hope you never forget how much you mean to me.
+    Thank you for being part of my world.
+    <br><br>
+    I love you! ♡
+  </div>
+</section>
+
+<footer>
+  Made with love, just for you ♡
+</footer>
+
+<script>
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = Math.random() > 0.5 ? "♡" : "✧";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.bottom = "-20px";
+  heart.style.color = "#e89bb7";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 5000);
+}, 900);
+</script>
+
+</body>
+</html>
